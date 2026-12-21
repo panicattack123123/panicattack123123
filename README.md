@@ -1,41 +1,60 @@
-<div align="center">
+# mono suite
 
-# mono
+Building ultra-lightweight native Windows 11 utilities in Rust. No Electron, no installers, zero telemetry — full `EN / RU` support out of the box.
 
-**Minimalist native Windows 11 utilities built in Rust.**
-*Monochrome Glass aesthetic · Single portable `.exe` · Zero Electron*
+[![Website](https://img.shields.io/badge/Website-mono_suite-18181B?style=flat-square&labelColor=09090B)](https://panicattack123123.github.io/mono/)
+[![Download monohub](https://img.shields.io/badge/Download-monohub-FAFAFA?style=flat-square&labelColor=09090B)](https://github.com/panicattack123123/monohub/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-18181B?style=flat-square&labelColor=09090B)](https://github.com/panicattack123123/monohub/blob/main/LICENSE)
+[![Platform: Windows 11](https://img.shields.io/badge/Platform-Windows_11-18181B?style=flat-square&labelColor=09090B)](https://panicattack123123.github.io/mono/)
 
-[Website & Downloads](https://panicattack123123.github.io/mono/) · [mono-core](https://github.com/panicattack123123/mono-core)
+---
 
-<br/>
+## monohub
 
-<a href="https://panicattack123123.github.io/mono/">
-  <img src="https://raw.githubusercontent.com/panicattack123123/mono/main/assets/suite.gif" alt="mono suite preview" width="760" />
+<a href="https://github.com/panicattack123123/monohub/releases/latest">
+  <img src="https://panicattack123123.github.io/mono/assets/monohub.png" alt="monohub — unified launcher and updater for mono suite" width="840" />
 </a>
 
-</div>
+Start here. **`monohub`** is the unified launcher and updater for the entire `mono` lineup.
+
+- Install & update all 6 utilities in 1 click directly from GitHub Releases.
+- Collapses all 6 tray icons into a single `monohub` icon.
+- Automatically detects existing/running utilities without duplicate downloads.
+- Live RAM monitor, unified autostart, and global hotkey sheet.
+
+**[→ Download latest monohub (.exe)](https://github.com/panicattack123123/monohub/releases/latest)**
 
 ---
 
-### mono suite
+## The Suite
 
-| Utility | Description | Download |
-| :--- | :--- | :---: |
-| **[monobar](https://github.com/panicattack123123/monobar)** | Clipboard history (text, screenshots, files), notes, inline calculator & timers on `Alt+Space` | [Latest](https://github.com/panicattack123123/monobar/releases/latest) |
-| **[monomix](https://github.com/panicattack123123/monomix)** | Per-app WASAPI audio mixer, voice auto-ducking, instant output switch & native OSD | [Latest](https://github.com/panicattack123123/monomix/releases/latest) |
-| **[monotrack](https://github.com/panicattack123123/monotrack)** | Local-only screen-time tracker with browser site breakdown, categories & Media AFK bypass | [Latest](https://github.com/panicattack123123/monotrack/releases/latest) |
-| **[monoled](https://github.com/panicattack123123/monoled)** | Bluetooth LE LED strip controller (`ELK-BLEDOM`) with GDI Ambilight & WASAPI FFT Music Sync | [Latest](https://github.com/panicattack123123/monoled/releases/latest) |
-| **[monovpn](https://github.com/panicattack123123/monovpn)** | Clean `sing-box` VPN client (`VLESS/Reality`, TUN & System Proxy, smart routing, live traffic) | [Latest](https://github.com/panicattack123123/monovpn/releases/latest) |
-| **[mono-core](https://github.com/panicattack123123/mono-core)** | Shared Rust crate: Monochrome Glass theme, Win32 DWM/tray helpers & silent GitHub updater | `git` crate |
+| App | What it does | Hotkey |
+| :--- | :--- | :--- |
+| **[monohub](https://github.com/panicattack123123/monohub)** | Unified launcher, updater & tray consolidator | — |
+| **[monobar](https://github.com/panicattack123123/monobar)** | Clipboard history, scratchpad, checklist, calculator & timers | `Alt + Space` |
+| **[monomix](https://github.com/panicattack123123/monomix)** | Per-app WASAPI volume mixer, auto-ducking & monochrome OSD | `Alt + Wheel` |
+| **[monotrack](https://github.com/panicattack123123/monotrack)** | Local screen time & website tracker with Media AFK bypass | `Tray` |
+| **[monoled](https://github.com/panicattack123123/monoled)** | BLE LED controller with GDI Ambilight & WASAPI FFT visualizer | `Ctrl + Alt + E` |
+| **[monovpn](https://github.com/panicattack123123/monovpn)** | Desktop VPN client powered by `sing-box` (TUN & Proxy, routing) | `Ctrl + Alt + V` |
+| **[monocap](https://github.com/panicattack123123/monocap)** | Zero-SSD-wear RAM Instant Replay & annotated screenshots | `Ctrl + ]` |
+| **[mono-core](https://github.com/panicattack123123/mono-core)** | Shared Rust crate (Monochrome Glass UI, DWM, tray, updater) | `lib` |
 
 ---
 
-<div align="center">
+## Philosophy
 
-`Rust` · `Win32` · `egui` · `WASAPI` · `WinRT BLE` · `sing-box`
+- **Portable:** single `.exe` (~6.5–7.5 MB each), no installers or background bloat.
+- **Private:** 100% local storage, zero telemetry, open source (MIT).
+- **Bilingual:** full `EN / RU` interface out of the box.
 
-<br/>
+---
 
-<sub>Made with love & Antigravity.</sub>
+## Tech Stack
 
-</div>
+![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&labelColor=09090B)
+![egui / eframe](https://img.shields.io/badge/egui_%2F_eframe-18181B?style=flat-square&labelColor=09090B)
+![Win32 API](https://img.shields.io/badge/Win32_API-18181B?style=flat-square&labelColor=09090B)
+![WinRT](https://img.shields.io/badge/WinRT-18181B?style=flat-square&labelColor=09090B)
+![DXGI](https://img.shields.io/badge/DXGI-18181B?style=flat-square&labelColor=09090B)
+![WASAPI](https://img.shields.io/badge/WASAPI-18181B?style=flat-square&labelColor=09090B)
+![sing-box](https://img.shields.io/badge/sing--box-18181B?style=flat-square&labelColor=09090B)
