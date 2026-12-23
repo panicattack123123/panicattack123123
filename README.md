@@ -17,8 +17,9 @@ Building ultra-lightweight native Windows 11 utilities in Rust. No Electron, no 
 
 Start here. **`monohub`** is the unified launcher and updater for the entire `mono` lineup.
 
-- Install & update all 6 utilities in 1 click directly from GitHub Releases.
-- Collapses all 6 tray icons into a single `monohub` icon.
+- Install & update all 7 utilities in 1 click directly from GitHub Releases (with SHA-256 verification).
+- Built-in 1-click in-app auto-updater across `monohub` and every utility.
+- Collapses all 7 tray icons into a single `monohub` icon.
 - Automatically detects existing/running utilities without duplicate downloads.
 - Live RAM monitor, unified autostart, and global hotkey sheet.
 
@@ -37,7 +38,8 @@ Start here. **`monohub`** is the unified launcher and updater for the entire `mo
 | **[monoled](https://github.com/panicattack123123/monoled)** | BLE LED controller with GDI Ambilight & WASAPI FFT visualizer | `Ctrl + Alt + E` |
 | **[monovpn](https://github.com/panicattack123123/monovpn)** | Desktop VPN client powered by `sing-box` (TUN & Proxy, routing) | `Ctrl + Alt + V` |
 | **[monocap](https://github.com/panicattack123123/monocap)** | Zero-SSD-wear RAM Instant Replay & annotated screenshots | `Ctrl + ]` |
-| **[mono-core](https://github.com/panicattack123123/mono-core)** | Shared Rust crate (Monochrome Glass UI, DWM, tray, updater) | `lib` |
+| **[monopress](https://github.com/panicattack123123/monopress)** | Native GPU/CPU video compressor for Discord & Telegram size limits | `Right-click` |
+| **[mono-core](https://github.com/panicattack123123/mono-core)** | Shared Rust crate (Monochrome Glass UI, DWM, tray, 1-click updater) | `lib` |
 
 ---
 
